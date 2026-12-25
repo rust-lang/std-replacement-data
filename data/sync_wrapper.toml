@@ -1,0 +1,6 @@
+description = """
+`core::sync::SyncView` (Rust 1.101) replaces `SyncWrapper`, with `as_mut` and \
+`as_pin_mut` replacing `get_mut` and `get_pin_mut`. It also implements \
+`Future`, replacing `SyncFuture`. `SyncStream` has no `std` equivalent.
+"""
+url = "https://doc.rust-lang.org/core/sync/struct.SyncView.html"
